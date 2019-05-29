@@ -10,7 +10,7 @@ La última vez fue en Córdoba, y pueden leer y ver un montón de notas que sali
 
 Con el objetivo de llegar a las próximas elecciones nacionales con un sistema mucho más robusto, seguro, escalable y usable, es que lanzamos esta convocatoria abierta para sumar colaboradores y colaboradoras interesados en participar y contribuir desde sus conocimientos a lo que es, en definitiva, una mejor democracia.
 
-A priori no hace falta un nivel avanzado de conocimiento. Es un sistema basado en Django bastante estándar. Python, javascript, UI, diseño gráfico, escritura de documentación, gestión de proyecto, sysadmining, comunicación, estadística, ciencia de datos... todo conocimiento es súper bienvenido.
+A priori no hace falta un nivel avanzado de conocimiento. Es un sistema basado en Django bastante estándar. Python, javascript, UI, diseño gráfico, SQL, escritura de documentación, gestión de proyecto, sysadmining, comunicación, estadística, ciencia de datos... todo conocimiento es súper bienvenido.
 
 Para comenzar, pueden sumarse al canal de slack #escrutinio-social desde nuestro espacio en Slack http://bit.ly/odc-slack
 
