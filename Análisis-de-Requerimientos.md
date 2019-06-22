@@ -30,13 +30,14 @@ Se debería permitir subir foto de cualquiera de los documentos que se generan d
  - Telegrama,
  - ¿Acta de fiscal? Esta es la copia que se lleva cada fiscal, que probablemente también tenga la firma de los otros fiscales y el presidente
 
-### User stories
+### User stories / Issues
+- [#40 Confirmación de acta entregada por mail](https://github.com/OpenDataCordoba/escrutinio-social/issues/40)
 - [Implementar API REST]
 - [Aplicación mobile (Android)]
 - [Bot de Telegram]
 - [Formulario web para carga de documentos.]
 
-## Épica: Catalogado / Transcripción / Carga / Digitalización de datos
+## Épica: Catalogado / Digitalización de datos / Comprobación de cargas
 ### Transcripcion
 Llamamos Catalogar Acta a la tarea de indentificar y registrar a qué mesa corresponde un acta que se encuentra en el sistema.
 
@@ -50,6 +51,10 @@ Llamamos Carga, Transcripción o Digitalización de datos a dar lectura al texto
 
 **Actualmente en el sistema se encuentra implementada la opción 1**
 
+Llamamos Comprobación de Carga o Chequeo de mesa, a dar lectura a una fotografía de un acta y comprobar que la transcripción realizada por otro usuario sea correcta
+
+
+
 ### Asignación de acta a Voluntario/Fiscal
  - Al Fiscal/Autoridad que subió la imagen debería asignarsele esa mesa para transcribir. 
  - A los Voluntarios que van ingresando deberían asignarseles las mesas que tengan menos lecturas
@@ -60,7 +65,9 @@ Llamamos Carga, Transcripción o Digitalización de datos a dar lectura al texto
    - Identificar al usuario que carga por su login o IP
  - Ranking de confianza a voluntarios
 
-### User stories
+### User stories / Issues
+ - [#51 Permitir multiples cargas para la misma mesa-categoria](https://github.com/OpenDataCordoba/escrutinio-social/issues/51)
+ - [#10 vista de resultados de mesa + Observar acta](https://github.com/OpenDataCordoba/escrutinio-social/issues/10)
  - [Transcripciones adicionales para una misma mesa]
  - [Soporte para categorías de cargos / cuerpos de boleta]
  - [Login de voluntarios anónimos]
@@ -74,8 +81,15 @@ Llamamos Carga, Transcripción o Digitalización de datos a dar lectura al texto
  - Visualización de resultados de cargos locales
  - Visualización por Frente / Interna
  - Visualización de Resultados cargados por los fiscales de una determinada fuerza política.
+ - Visualización de resultados de Mesa
  - Geo-Visualización sobre mapa http://democraciaconcodigos.github.io/proyectos/
  - Tablero de control: Permite visualizar una tabla con todas las mesas de una región (ciudad) coloreandolas por estado (sin foto, foto subida pero no transcripta, menos de N=3 transcripciones, más de N transcripciones)
+
+### User Stories / Issues
+  - [#10 vista de resultados de mesa](https://github.com/OpenDataCordoba/escrutinio-social/issues/10)
+  - [#47 API de resultados](https://github.com/OpenDataCordoba/escrutinio-social/issues/47)
+  - [#46 Refactor de Resultados](https://github.com/OpenDataCordoba/escrutinio-social/issues/46)
+
 
 ## Épica: Dashboard
  - Panel de estado de mesas: cuáles tienen actas ya subidas y cuáles no; cuáles mesas fueron fiscalizadas, cuales no, y cuales presentan ambigüedades o conflictos.
@@ -99,6 +113,8 @@ Llamamos Carga, Transcripción o Digitalización de datos a dar lectura al texto
 
 ## Sindicación de servidores
 El sistema podría pensarse desde el principio como una red de servidores que cubran regiones y aporten los datos resumidos a un sistema central, o de forma distribuida se pasen los datos en un esquema p2p o mesh.
+
+  - [#52  Consolidación de datos desde multiples instancias](https://github.com/OpenDataCordoba/escrutinio-social/issues/52)
 
 ## Ideas
 
