@@ -68,3 +68,44 @@ Llamamos Carga, Transcripción o Digitalización de datos a dar lectura al texto
  - [Asignación de mesas a voluntarios]
  - [Validación de carga de resultados de mesa]
  - [Carga de datos en Centro de Cómputos]
+
+## Épica: Visualización de resultados
+ - Visualización de resultados similar al sitio oficial
+ - Visualización de resultados de cargos locales
+ - Visualización por Frente / Interna
+ - Visualización de Resultados cargados por los fiscales de una determinada fuerza política.
+ - Geo-Visualización sobre mapa http://democraciaconcodigos.github.io/proyectos/
+ - Tablero de control: Permite visualizar una tabla con todas las mesas de una región (ciudad) coloreandolas por estado (sin foto, foto subida pero no transcripta, menos de N=3 transcripciones, más de N transcripciones)
+
+## Épica: Dashboard
+ - Panel de estado de mesas: cuáles tienen actas ya subidas y cuáles no; cuáles mesas fueron fiscalizadas, cuales no, y cuales presentan ambigüedades o conflictos.
+ - Usuarios online, usuarios diferentes.
+ - Cantidad de mesas cargadas
+ - Cantidad de mesas "en espera"
+ - Visualización sintética de resultados: ej, porcentaje de las dos primeras fuerzas hasta el momento por categoría.
+ - Estadisticas y control
+   - Vista de datos por usuario:
+     - Qué mesas cargó un usuario determinado, con enlace a "la carga"
+     - Para cada "carga" de un usuario, mostrar un indicador que informe sobre la ¿exactitud? es esa carga.
+   - Vista de datos por Mesa: lista de usuario que cargaron datos para esa mesa, con enlace a "la carga" e indicador de la ¿exactitud? de cada carga.
+   - Vista de usuarios y confianza: Lista los usuarios que están dentro de las cargas confiables y usuarios con cargas no confiables
+   - Vista de mesas y resumen de cargas iguales (confiables) vs cargas distintas
+
+
+## Comparación con sistema oficial
+ - Buscar algún proyecto existente que haga esto
+ - Registrar avance de carga para una ciudad puntual
+ - Registrar cuándo suben cada mesa/telegrama
+
+## Sindicación de servidores
+El sistema podría pensarse desde el principio como una red de servidores que cubran regiones y aporten los datos resumidos a un sistema central, o de forma distribuida se pasen los datos en un esquema p2p o mesh.
+
+## Ideas
+
+# Historias
+## Historias de usuario
+
+(todo)
+- Como <A> quiero <X...> 
+
+
