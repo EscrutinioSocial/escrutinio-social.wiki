@@ -34,8 +34,8 @@ Se debería permitir subir foto de cualquiera de los documentos que se generan d
 - [#40 Confirmación de acta entregada por mail](https://github.com/OpenDataCordoba/escrutinio-social/issues/40)
 - [#72 US: API REST para cargar documentos](https://github.com/OpenDataCordoba/escrutinio-social/issues/72)
 - [#73 Aplicación mobile (Android)](https://github.com/OpenDataCordoba/escrutinio-social/issues/73)
-- [#74 Bot de Telegram]
-- [#75 Formulario web para carga de documentos.]
+- [#74 Bot de Telegram](https://github.com/OpenDataCordoba/escrutinio-social/issues/74)
+- [#75 Formulario web para carga de documentos.](https://github.com/OpenDataCordoba/escrutinio-social/issues/75)
 
 ## Épica: Catalogado / Digitalización de datos / Comprobación de cargas
 ### Transcripcion
@@ -68,13 +68,15 @@ Llamamos Comprobación de Carga o Chequeo de mesa, a dar lectura a una fotograf�
 ### User stories / Issues
  - [#51 Permitir multiples cargas para la misma mesa-categoria](https://github.com/OpenDataCordoba/escrutinio-social/issues/51)
  - [#10 vista de resultados de mesa + Observar acta](https://github.com/OpenDataCordoba/escrutinio-social/issues/10)
+ - [#76 Carga de datos en Centro de Cómputos](https://github.com/OpenDataCordoba/escrutinio-social/issues/76)
+
  - [Transcripciones adicionales para una misma mesa]
  - [Soporte para categorías de cargos / cuerpos de boleta]
  - [Login de voluntarios anónimos]
  - [Mejorar vista para carga de resultados]
  - [Asignación de mesas a voluntarios]
  - [Validación de carga de resultados de mesa]
- - [Carga de datos en Centro de Cómputos]
+
 
 ## Épica: Visualización de resultados
  - Visualización de resultados similar al sitio oficial
