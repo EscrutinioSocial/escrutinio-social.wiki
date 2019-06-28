@@ -32,10 +32,10 @@ Se debería permitir subir foto de cualquiera de los documentos que se generan d
 
 ### User stories / Issues
 - [#40 Confirmación de acta entregada por mail](https://github.com/OpenDataCordoba/escrutinio-social/issues/40)
-- [Implementar API REST]
-- [Aplicación mobile (Android)]
-- [Bot de Telegram]
-- [Formulario web para carga de documentos.]
+- [#72 US: API REST para cargar documentos](https://github.com/OpenDataCordoba/escrutinio-social/issues/72)
+- [#73 Aplicación mobile (Android)](https://github.com/OpenDataCordoba/escrutinio-social/issues/73)
+- [#74 Bot de Telegram]
+- [#75 Formulario web para carga de documentos.]
 
 ## Épica: Catalogado / Digitalización de datos / Comprobación de cargas
 ### Transcripcion
